@@ -22,8 +22,6 @@ O projeto utiliza a biblioteca [ResponsiveVoice](https://responsivevoice.org/) p
    git clone https://github.com/seu-usuario/js-curso-2-aula_5.git
 Acesse a pasta do projeto:
 
-
-cd js-curso-2-aula_5
 Abra o arquivo index.html em seu navegador.
 
 🎮 Como Jogar
